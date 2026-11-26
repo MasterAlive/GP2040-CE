@@ -5,33 +5,33 @@ import { parseArgs } from 'node:util';
 function printUsage() {
 	console.log(
 		'usage:      npm run check-locale -- [option]\n' +
-			'on Windows: node ./scripts/checklocale.js [option]\n' +
-			'options:\n' +
-			'  -l|--locale <locale> Check changes in baselocale from last change in <locale>\n' +
-			'    de de-DE  Check changes in en from last change in de-DE\n' +
-			'    fr fr-FR  Check changes in en from last change in fr-FR\n' +
-			'    ja ja-JP  Check changes in en from last change in ja-JP\n' +
-			'    ko ko-KR  Check changes in en from last change in ko-KR\n' +
-			'    pt pt-BR  Check changes in en from last change in pt-BR\n' +
-			'    tr tr-TR  Check changes in en from last change in tr-TR\n' +
-			'    zh zh-CN  Check changes in en from last change in zh-CN\n' +
-			'  -f|--from <history> go back <history> commits in <locale> (default: 1)\n' +
-			'  -t|--to <history> which commit to diff against (default: 0 = HEAD)\n' +
-			'  -b|--baselocale <locale> Locale folder to get the diffs in (default: en)\n' +
-			'    en        Get diffs in en Locale directory (default)\n' +
-			'    de de-DE  Get diffs in de-DE Locale directory\n' +
-			'    fr fr-FR  Get diffs in fr-FR Locale directory\n' +
-			'    ja ja-JP  Get diffs in ja-JP Locale directory\n' +
-			'    ko ko-KR  Get diffs in ko-KR Locale directory\n' +
-			'    pt pt-BR  Get diffs in pt-BR Locale directory\n' +
-			'    tr tr-TR  Get diffs in tr-TR Locale directory\n' +
-			'    zh zh-CN  Get diffs in zh-CN Locale directory\n' +
-			'Example 1: check changes in en locale from last change in de-DE\n' +
-			'  npm run check-locale -- -l de\n' +
-			'Example 2: check changes in en locale from 3rd previous commit to 2nd previous commit in zh-CN\n' +
-			'  npm run check-locale -- -l zh -f 3 -t 2\n' +
-			'Example 2: check changes in ko-KR locale from 2nd previous commit to HEAD in ja-JP\n' +
-			'  npm run check-locale -- -l ja -b ko -f 2',
+		'on Windows: node ./scripts/checklocale.js [option]\n' +
+		'options:\n' +
+		'  -l|--locale <locale> Check changes in baselocale from last change in <locale>\n' +
+		'    de de-DE  Check changes in en from last change in de-DE\n' +
+		'    fr fr-FR  Check changes in en from last change in fr-FR\n' +
+		'    ja ja-JP  Check changes in en from last change in ja-JP\n' +
+		'    ko ko-KR  Check changes in en from last change in ko-KR\n' +
+		'    pt pt-BR  Check changes in en from last change in pt-BR\n' +
+		'    tr tr-TR  Check changes in en from last change in tr-TR\n' +
+		'    zh zh-CN  Check changes in en from last change in zh-CN\n' +
+		'  -f|--from <history> go back <history> commits in <locale> (default: 1)\n' +
+		'  -t|--to <history> which commit to diff against (default: 0 = HEAD)\n' +
+		'  -b|--baselocale <locale> Locale folder to get the diffs in (default: en)\n' +
+		'    en        Get diffs in en Locale directory (default)\n' +
+		'    de de-DE  Get diffs in de-DE Locale directory\n' +
+		'    fr fr-FR  Get diffs in fr-FR Locale directory\n' +
+		'    ja ja-JP  Get diffs in ja-JP Locale directory\n' +
+		'    ko ko-KR  Get diffs in ko-KR Locale directory\n' +
+		'    pt pt-BR  Get diffs in pt-BR Locale directory\n' +
+		'    tr tr-TR  Get diffs in tr-TR Locale directory\n' +
+		'    zh zh-CN  Get diffs in zh-CN Locale directory\n' +
+		'Example 1: check changes in en locale from last change in de-DE\n' +
+		'  npm run check-locale -- -l de\n' +
+		'Example 2: check changes in en locale from 3rd previous commit to 2nd previous commit in zh-CN\n' +
+		'  npm run check-locale -- -l zh -f 3 -t 2\n' +
+		'Example 2: check changes in ko-KR locale from 2nd previous commit to HEAD in ja-JP\n' +
+		'  npm run check-locale -- -l ja -b ko -f 2',
 	);
 }
 
@@ -60,6 +60,8 @@ function getLocaleDir(locale) {
 		case 'zh':
 		case 'zh-CN':
 			return './src/Locales/zh-CN/';
+		case 'fa-IR':
+			return './src/Locales/fa-IR/';
 		default:
 			console.log(`${locale} is not a valid locale`);
 			printUsage();
@@ -101,11 +103,11 @@ function getDiff(fromHash, toHash, diffPath) {
 
 	console.log(
 		'------------------------------------------------------------------------\n' +
-			`commit log of ${fromHash}:\n` +
-			`${fromLog}\n` +
-			'------------------------------------------------------------------------\n' +
-			`commit log of ${toHash}:\n` +
-			`${toLog}`,
+		`commit log of ${fromHash}:\n` +
+		`${fromLog}\n` +
+		'------------------------------------------------------------------------\n' +
+		`commit log of ${toHash}:\n` +
+		`${toLog}`,
 	);
 
 	const gitDiff = spawn('git', ['diff', fromHash, toHash, '--', diffPath], {

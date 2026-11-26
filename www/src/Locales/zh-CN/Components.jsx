@@ -10,6 +10,7 @@ export default {
 		'es-MX': 'Español (墨西哥西班牙语)',
 		'tr-TR': 'Türkçe (土耳其语)',
 		'fr-FR': 'Français (法语)',
+		'fa-IR': 'فارسی (波斯语)',
 	},
 	'color-scheme': {
 		dark: '深色',

@@ -1,0 +1,37 @@
+export default {
+	'header-text': 'تنظیمات تجهیزات جانبی',
+	'sub-header-text': '',
+	'pins-label': 'Pins',
+	'pin-in-use': 'در حال استفاده',
+	'i2c-label': 'I\u00B2C',
+	'i2c-desc-header': 'I\u00B2C اطلاعت راجع به',
+	'i2c-description':
+		'رابط \u2066I\u00B2C\u2069  یک اینترفیس دو رشته هست که برای ارتباط با یک سری تجهیزات جانبی استفاده می شود. مثلا نمایشگر ها، اکستندر پین و سنسور هایی که از \u2066SDA\u2069 و \u2066SCL\u2069 پشتیبانی می کنند. رزبری پای پیکو \u2066(RP2040)\u2069  تا دو عدد بلاک \u2066I\u00B2C\u2069 رو میتونه پشتیبانی کنه: \u2066I2C0\u2069 و \u2066I2C1\u2069. لیست زیر پین های قابل استفاده برای هر بلاک رو نشون میده:\u200F',
+	'spi-label': 'SPI',
+	'spi-desc-header': 'SPI اطلاعات راجع به',
+	'spi-description':
+		'رابط \u2066SPI\u2069  یک اینترفیس چهار رشته هست که برای ارتباط با یک سری تجهیزات جانبی استفاده می شود. مثلا نمایشگر ها، اکستندر پین و سنسور هایی که از دیتا لاین های \u2066RX\u2069 و \u2066TX\u2069 به علاوه \u2066SCK\u2069 به عنوان کلاک و \u2066CS\u2069 به عنوان پایه سینک استفاده میکنند. رزبری پای پیکو \u2066(RP2040)\u2069 تا دو عدد بلاک \u2066SPI\u2069 رو میتونه پشتیبانی کنه: \u2066SPI0\u2069 و \u2066SPI1\u2069. لیست زیر پین های قابل استفاده برای هر بلاک رو نشون میده:\u200F',
+	'usb-label': 'USB Host',
+	'usb-desc-header': 'USB اطلاعات راجع به هاست',
+	'usb-description':
+		'هاست یو اس بی به شما این اجازه رو میده که یک بتونید یک کلاینت یو اس بی به این دستگاه متصل کنید. مثلا صفحه کلید، دسته یا هر دستگاه های دیگه.\u200F',
+	'peripheral-toggle-unavailable':
+		'تجهیز \u2066"{{name}}"\u2069 قابل فعال سازی نیست.  قابل دسترسی نیست. داخل قسمت  \u2066<0>Peripheral Mapping</0>\u2069 فعالش کنید.\u200F',
+	'pin-sda-label': 'SDA',
+	'pin-scl-label': 'SCL',
+	'option-speed-label': 'سرعت',
+	'option-speed-choice-100000-label': 'معمولی',
+	'option-speed-choice-400000-label': 'سریع',
+	'option-speed-choice-1000000-label': 'سریع تر',
+	'pin-rx-label': 'RX',
+	'pin-cs-label': 'CS',
+	'pin-sck-label': 'SCK',
+	'pin-tx-label': 'TX',
+	'pin-dp-label': 'D+',
+	'pin-dm-label': 'D-',
+	'usb-pins-consecutive': 'پین های \u2066D+\u2069 و \u2066D-\u2069 باید پشت سر هم باشند.\u200F',
+	'pin-enable5v-label': 'Enable 5V',
+	'option-order-label': 'GPIO Pin Order',
+	'option-order-choice-0-label': 'D+/D-',
+	'option-order-choice-1-label': 'D-/D+',
+};

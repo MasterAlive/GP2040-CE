@@ -1,0 +1,10 @@
+export default {
+	INPUT_MODE_DEVICE_TYPE_DRUM: 'طبل',
+	INPUT_MODE_DEVICE_TYPE_GAMEPAD: 'دسته بازی',
+	INPUT_MODE_DEVICE_TYPE_GAMEPAD_ALT: 'دسته بازی (جایگزین)',
+	INPUT_MODE_DEVICE_TYPE_GUITAR: 'گیتار',
+	INPUT_MODE_DEVICE_TYPE_HOTAS: 'دسته خلبانی/هوتاس',
+	INPUT_MODE_DEVICE_TYPE_WHEEL: 'فرمون بازی',
+	INPUT_MODE_DEVICE_TYPE_MECHA: 'Mecha/Mobile Frame',
+	INPUT_MODE_DEVICE_TYPE_ARCADE_STICK: 'کنترل آرکید',
+};

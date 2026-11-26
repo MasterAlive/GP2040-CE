@@ -10,6 +10,7 @@ import koKR from './Locales/ko-KR/Index';
 import esMX from './Locales/es-MX/Index';
 import trTR from './Locales/tr-TR/Index';
 import frFR from './Locales/fr-FR/Index';
+import faIR from './Locales/fa-IR/Index';
 
 i18n
 	.use(LanguageDetector)
@@ -34,6 +35,7 @@ i18n
 			'es-MX': esMX,
 			'tr-TR': trTR,
 			'fr-FR': frFR,
+			'fa-IR': faIR,
 		},
 	});
 
